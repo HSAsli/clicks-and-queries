@@ -1,0 +1,101 @@
+/* Shared presentation for structured Lexical blocks and draft chrome. */
+
+.oi-legacy {
+  display: contents;
+}
+
+.oi-variant-measurement .figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.oi-variant-measurement .codeblock-head .oi-copy-btn {
+  margin-left: auto;
+  background: transparent;
+  color: var(--code-text);
+  border: 1px solid var(--code-line);
+  border-radius: 5px;
+  padding: 5px 12px;
+  cursor: pointer;
+  font: 700 12px/1.2 var(--mono);
+}
+
+.oi-variant-measurement .codeblock-head .oi-copy-btn:hover {
+  background: #44382e;
+}
+
+.oi-variant-measurement .codeblock.is-wrap pre code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.oi-draft-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 16px;
+  padding: 10px 16px;
+  background: var(--highlight);
+  color: var(--ink);
+  border-bottom: 2px solid var(--ink);
+  font: 700 13px/1.4 var(--body);
+  text-align: center;
+}
+
+.oi-draft-banner a {
+  color: var(--ink);
+  text-underline-offset: 3px;
+}
+
+.oi-not-found {
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font: 400 18px/1.65 var(--body);
+  padding: 48px 16px 80px;
+}
+
+.oi-not-found .oi-not-found-frame {
+  width: min(100% - 32px, 640px);
+  margin: 0 auto;
+}
+
+.oi-not-found .eyebrow {
+  font: 700 12px/1.4 var(--mono);
+  color: var(--orange-text);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 16px;
+}
+
+.oi-not-found h1 {
+  font: 700 34px/1.2 var(--body);
+  letter-spacing: -0.02em;
+  margin: 0 0 14px;
+}
+
+.oi-not-found p {
+  color: var(--ink-muted);
+  margin: 0 0 24px;
+}
+
+.oi-not-found .btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--brand-orange);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-sticker);
+  padding: 11px 20px;
+  font: 700 15px/1 var(--body);
+  text-decoration: none;
+}
+
+.oi-not-found .btn:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--ink);
+}

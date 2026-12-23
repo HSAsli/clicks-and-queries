@@ -1,0 +1,45 @@
+/* Orange Ink design tokens, shared by every public page. */
+:root {
+  color-scheme: light;
+
+  --paper: #fbf6ee;
+  --raised: #f3eadb;
+  --paper-raised: #f3eadb;
+  --ink: #1f1a17;
+  --muted: #6b625a;
+  --ink-muted: #6b625a;
+  --rule: #e2d6c3;
+  --orange: #e37400;
+  --brand-orange: #e37400;
+  --highlight: #f9ab00;
+  --orange-text: #a65300;
+  --teal: #0b7a75;
+
+  --chart-focus: #d16a00;
+  --chart-compare: #0b7a75;
+  --chart-noise: #c9bfb2;
+
+  --code-surface: #1f1a17;
+  --code-text: #f4ece0;
+  --code-keyword: #ff9a3d;
+  --code-string: #5fd0c6;
+  --code-number: #f9ab00;
+  --code-function: #d6a8f0;
+  --code-comment: #b3a797;
+  --code-line: #938878;
+
+  --tip-surface: #e3efec;
+  --warn-surface: #fce9d4;
+
+  --body: var(--font-instrument-sans), "Instrument Sans", system-ui, sans-serif;
+  --mono: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+  --display: var(--font-bricolage-grotesque), "Bricolage Grotesque", var(--font-instrument-sans), system-ui, sans-serif;
+
+  --space-s: 8px;
+  --space-m: 16px;
+  --space-l: 32px;
+  --radius-s: 4px;
+  --radius-m: 10px;
+  --radius-pill: 999px;
+  --shadow-sticker: 3px 3px 0 var(--ink);
+}
