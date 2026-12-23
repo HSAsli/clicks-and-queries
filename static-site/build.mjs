@@ -30,6 +30,8 @@ try {
   const out = path.join(dir, 'out')
   // GitHub Pages must serve Next's underscore-prefixed asset directory.
   await writeFile(path.join(out, '.nojekyll'), '')
+  // Custom domain for GitHub Pages (https://clicksandqueries.com).
+  await writeFile(path.join(out, 'CNAME'), 'clicksandqueries.com\n')
   const licenses = path.join(out, 'licenses', 'fonts')
   await mkdir(licenses, { recursive: true })
   for (const name of ['InstrumentSans-OFL.txt', 'IBMPlexMono-OFL.txt', 'BricolageGrotesque-OFL.txt']) {
