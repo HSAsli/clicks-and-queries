@@ -1,0 +1,25 @@
+1:"$Sreact.fragment"
+2:I[4336,[],""]
+3:I[3286,[],""]
+a:I[1933,[],"OutletBoundary"]
+b:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[1933,[],"$e"]
+10:"MetadataBoundary"
+11:I[1933,[],"$10"]
+:HL["/_next/static/css/521d23ee2ec05228.css","style"]
+5:X
+8:X
+8:C
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"oi-not-found","children":["$","div",null,{"className":"oi-not-found-frame","children":[["$","p",null,{"className":"eyebrow","children":"404 · Page not found"}],["$","h1",null,{"children":"That page could not be found"}],["$","p",null,{"children":"The address may be wrong, or the article may not be published yet."}],["$","a",null,{"className":"btn","href":"/","children":"Back to Clicks & Queries"}]]}]}],null,["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":"$@d","v":null,"s":"$5"}}]]
+6:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/521d23ee2ec05228.css","precedence":"next"}]],["$","html",null,{"lang":"en-GB","className":"__variable_ae1999 __variable_4e4828 __variable_8daa4d","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"className":"oi-not-found","children":["$","div",null,{"className":"oi-not-found-frame","children":[["$","p",null,{"className":"eyebrow","children":"404 · Page not found"}],["$","h1",null,{"children":"That page could not be found"}],["$","p",null,{"children":"The address may be wrong, or the article may not be published yet."}],["$","a",null,{"className":"btn","href":"/","children":"Back to Clicks & Queries"}]]}]}],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$Lf",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Clicks & Queries"}],["$","meta","1",{"name":"description","content":"Practical articles on web analytics, SEO, and marketing data engineering."}]]}]}],null]}],null]}],"p":"$@12","v":null,"s":"$5"}},"a":"$@13","u":"$@14","b":"A9c--amBUY9i8rDlM1eWF"}
+c:null
+5:300
+14:true
+5:C
+13:0
+7:"$undefined"
+4:"$undefined"
+12:"$undefined"
+d:"$undefined"

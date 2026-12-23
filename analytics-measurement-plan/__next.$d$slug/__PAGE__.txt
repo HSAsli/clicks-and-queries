@@ -1,0 +1,429 @@
+1:"$Sreact.fragment"
+2:I[4336,[],""]
+3:I[3286,[],""]
+63:"ViewportBoundary"
+64:I[1933,[],"$63"]
+65:"MetadataBoundary"
+66:I[1933,[],"$65"]
+67:"$Sreact.suspense"
+:HL["/_next/static/css/521d23ee2ec05228.css","style"]
+:HL["/brand/clicks-and-queries-mark.svg","image"]
+5:X
+8:X
+8:C
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","div",null,{"className":"oi-home","children":["$","header",null,{"className":"masthead frame","children":[["$","div",null,{"className":"brand","children":[["$","img",null,{"src":"/brand/clicks-and-queries-mark.svg","width":44,"height":44,"alt":""}],["$","div",null,{"children":[["$","p",null,{"className":"brand-name","children":"Clicks & Queries"}],["$","p",null,{"className":"tagline","children":"Web analytics, SEO, and marketing data engineering"}]]}]]}],["$","nav",null,{"className":"navigation","aria-label":"Main navigation","children":[["$","a",null,{"href":"/","children":"Home"}],["$","a",null,{"href":"/about/","children":"About"}],["$","a",null,{"href":"/subscribe/","children":"Subscribe"}]]}]]}]}],[null,["$","div",null,{"className":"oi-variant-measurement","children":["$","main",null,{"className":"page","children":[["$","header",null,{"children":[["$","p",null,{"className":"eyebrow","children":"Measurement · Guide"}],["$","h1",null,{"children":"Analytics measurement plan: how to build one (with a template)"}],["$","p",null,{"className":"dek","children":"This guide answers one question: how do you decide what to track, so every number you collect actually helps the business?"}],["$","p",null,{"className":"byline","children":[["By ",["$","a",null,{"href":"/about/","children":"H.S.Asli"}],""]," · ",["Updated ",["$","time",null,{"dateTime":"2026-10-27","children":"27 October 2026"}]]]}]]}],["$","div",null,{"className":"oi-measurement-content","children":[["$","div","0",{"className":"lede","children":[["$","p","0",{"children":["By the end, you’ll have a plan like this one, for a local news site that earns from ads and subscriptions (invented site, sample data). Each row answers four questions: what do we measure, what counts as success and by when, which groups do we compare, and where does the data come from?"]}]]}],["$","$1","1",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c821413",{"scope":"col","children":"Goal"}],["$","th","6b26a0e4ffd7cdb54c821414",{"scope":"col","children":"What you measure (KPI)"}],["$","th","6b26a0e4ffd7cdb54c821415",{"scope":"col","children":"Target"}],["$","th","6b26a0e4ffd7cdb54c821416",{"scope":"col","children":"Compare by"}],["$","th","6b26a0e4ffd7cdb54c821417",{"scope":"col","children":"Data source"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c82141d",{"children":[["$","td","6b26a0e4ffd7cdb54c821413",{"data-label":"Goal","children":[["$","$1","r0c0-0",{"children":[null,["More subscribers"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821414",{"data-label":"KPI","children":[["$","strong",null,{"children":["Subscription rate"]}],["$","span",null,{"className":"cell-note","children":["Share of users who subscribe in a month"]}]]}],["$","td","6b26a0e4ffd7cdb54c821415",{"data-label":"Target","children":[["$","$1","r0c2-0",{"children":[null,["0.12% by month 6"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821416",{"data-label":"Compare by","children":[["$","$1","r0c3-0",{"children":[null,["Traffic source, section"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821417",{"data-label":"Source","children":[["$","$1","r0c4-0",{"children":[null,["Subscription system + GA4 ",["$","code","r0c4-0-0",{"className":"code","children":"purchase"}]]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821423",{"children":[["$","td","6b26a0e4ffd7cdb54c821413",{"data-label":"Goal","children":["$La"]}],"$Lb","$Lc","$Ld","$Le"]}],"$Lf"]}]]}],null]}],"$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36","$L37","$L38","$L39","$L3a","$L3b","$L3c","$L3d","$L3e","$L3f","$L40","$L41","$L42","$L43","$L44","$L45","$L46","$L47","$L48","$L49","$L4a","$L4b","$L4c","$L4d","$L4e","$L4f","$L50","$L51","$L52","$L53","$L54","$L55","$L56","$L57","$L58","$L59","$L5a","$L5b","$L5c","$L5d","$L5e","$L5f","$L60"]}]]}]}]]],null,"$L61"]}],"p":"$@62","v":null,"s":"$5"}}]]
+6:[["children",{"s":{"n":"slug","t":"d","k":"analytics-measurement-plan","s":["_not-found","_global-error","about","subscribe"]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@7","v":"$8","s":"$5"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/521d23ee2ec05228.css","precedence":"next"}]],["$","html",null,{"lang":"en-GB","className":"__variable_ae1999 __variable_4e4828 __variable_8daa4d","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"className":"oi-not-found","children":["$","div",null,{"className":"oi-not-found-frame","children":[["$","p",null,{"className":"eyebrow","children":"404 · Page not found"}],["$","h1",null,{"children":"That page could not be found"}],["$","p",null,{"children":"The address may be wrong, or the article may not be published yet."}],["$","a",null,{"className":"btn","href":"/","children":"Back to Clicks & Queries"}]]}]}],[]]}]}]}]]}],"p":"$@4","v":null,"s":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$L64",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L66",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$67",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Analytics Measurement Plan: How to Build One (With a Template)"}],["$","meta","1",{"name":"description","content":"Learn how to build an analytics measurement plan, with a free template, a worked example, and the four failures a plan prevents."}]]}]}],null]}],null]}],"p":"$@68","v":null,"s":"$5"}},"a":"$@69","u":"$@6a","b":"A9c--amBUY9i8rDlM1eWF"}
+81:I[1933,[],"OutletBoundary"]
+a:["$","$1","r1c0-0",{"children":[null,["More revenue per view"]]}]
+b:["$","td","6b26a0e4ffd7cdb54c821414",{"data-label":"KPI","children":[["$","strong",null,{"children":["RPM"]}],["$","span",null,{"className":"cell-note","children":["Ad revenue per 1,000 pageviews"]}]]}]
+c:["$","td","6b26a0e4ffd7cdb54c821415",{"data-label":"Target","children":[["$","$1","r1c2-0",{"children":[null,["$$7.60 by month 6"]]}]]}]
+d:["$","td","6b26a0e4ffd7cdb54c821416",{"data-label":"Compare by","children":[["$","$1","r1c3-0",{"children":[null,["Section, traffic source"]]}]]}]
+e:["$","td","6b26a0e4ffd7cdb54c821417",{"data-label":"Source","children":[["$","$1","r1c4-0",{"children":[null,["Ad network"]]}]]}]
+f:["$","tr","6b26a0e4ffd7cdb54c821429",{"children":[["$","td","6b26a0e4ffd7cdb54c821413",{"data-label":"Goal","children":[["$","$1","r2c0-0",{"children":[null,["Keep subscribers"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821414",{"data-label":"KPI","children":[["$","strong",null,{"children":["Monthly churn rate"]}],["$","span",null,{"className":"cell-note","children":["Share of subscribers who cancel or don’t renew"]}]]}],["$","td","6b26a0e4ffd7cdb54c821415",{"data-label":"Target","children":[["$","$1","r2c2-0",{"children":[null,["3.5% by month 6"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821416",{"data-label":"Compare by","children":[["$","$1","r2c3-0",{"children":[null,["Traffic source at sign-up, plan type"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821417",{"data-label":"Source","children":[["$","$1","r2c4-0",{"children":[null,["Subscription system"]]}]]}]]}]
+10:["$","p","2",{"className":"cta-line","children":[["$","a",null,{"className":"btn","href":"#template","children":"Get the free template"}],["$","span",null,{"className":"caption","children":"CSV · opens in Excel and Google Sheets"}]]}]
+11:["$","span","3",{"id":"what-is","className":"oi-anchor","aria-hidden":"true"}]
+12:["$","h2","4",{"children":["What is an analytics measurement plan?"]}]
+13:["$","p","5",{"children":["An analytics measurement plan is a document that ",["$","mark","1",{"className":"hl","children":"connects your business goals to the data you collect"}],". For each goal, it lists the key numbers that show progress (KPIs), what counts as success (targets), which groups to compare each number across (often called segments), and where the data comes from."]}]
+14:["$","p","6",{"children":["This structure follows Avinash Kaushik’s Digital Marketing and Measurement Model, the framework most measurement plans are built on."]}]
+15:["$","p","7",{"children":["Think of it as a bridge. On one side are your business goals: what the business wants. On the other side is the data you collect in tools like GA4, Adobe Analytics or Mixpanel. The bridge between them is built from KPIs, and each KPI comes with a target: the number that tells you you’ve succeeded."]}]
+6b:T1982,<figure class="figure bridge-figure">
+      <svg class="bridge" viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bridge-title bridge-desc">
+        <title id="bridge-title">A measurement plan as a bridge of KPIs between business goals and tracked data</title>
+        <desc id="bridge-desc">On the left bank stand three business goals: more subscribers, more revenue per view, and keep subscribers. On the right bank stand three data sources: the GA4 purchase event, the ad network’s revenue export, and the subscription system. Next to them is a pile of grey squares marked Tracked, but not used. A bridge called Measurement plan connects the banks. Its deck is three planks, one per KPI with its target: subscription rate, 0.12% by month 6; RPM, $7.60 by month 6; monthly churn rate, 3.5% by month 6.</desc>
+
+        <text class="fig-title" x="16" y="30">Business goals</text>
+        <text class="fig-sub" x="16" y="52">What the business wants</text>
+        <text class="fig-title" x="624" y="30" text-anchor="end">Tracked data</text>
+        <text class="fig-sub" x="624" y="52" text-anchor="end">What gets collected</text>
+
+        <path class="water" d="M210,362 q8,-5 16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0"></path>
+        <path class="water" d="M218,375 q8,-5 16,0 t16,0 t16,0 t16,0 t16,0 t16,0 t16,0"></path>
+
+        <path class="bank" d="M0,260 L126,260 C132,295 122,335 128,400 L0,400 Z"></path>
+        <path class="sketch" d="M0,260 L126,260 C132,295 122,335 128,400"></path>
+        <path class="bank" d="M640,260 L422,260 C416,295 426,335 420,400 L640,400 Z"></path>
+        <path class="sketch" d="M640,260 L422,260 C416,295 426,335 420,400"></path>
+
+        <path class="sketch" d="M126,340 Q274,224 422,340"></path>
+        <path class="sketch" d="M162,260 V315 M198,260 V297 M236,260 V286 M274,260 V282 M312,260 V286 M350,260 V297 M386,260 V315"></path>
+
+        <text class="fig-title" x="274" y="164" text-anchor="middle">Measurement plan</text>
+        <text class="fig-sub" x="274" y="184" text-anchor="middle">Built from KPIs</text>
+
+        <rect class="deck-shadow" x="121" y="199" width="100" height="64" rx="4"></rect>
+        <rect class="deck-shadow" x="227" y="199" width="100" height="64" rx="4"></rect>
+        <rect class="deck-shadow" x="333" y="199" width="100" height="64" rx="4"></rect>
+
+        <rect class="deck" x="118" y="196" width="100" height="64" rx="4"></rect>
+        <text class="fig-plank" x="168" y="216" text-anchor="middle">Subscription</text>
+        <text class="fig-plank" x="168" y="232" text-anchor="middle">rate</text>
+        <text class="fig-target" x="168" y="250" text-anchor="middle">0.12% by month 6</text>
+
+        <rect class="deck" x="224" y="196" width="100" height="64" rx="4"></rect>
+        <text class="fig-plank" x="274" y="224" text-anchor="middle">RPM</text>
+        <text class="fig-target" x="274" y="250" text-anchor="middle">$7.60 by month 6</text>
+
+        <rect class="deck" x="330" y="196" width="100" height="64" rx="4"></rect>
+        <text class="fig-plank" x="380" y="216" text-anchor="middle">Monthly</text>
+        <text class="fig-plank" x="380" y="232" text-anchor="middle">churn rate</text>
+        <text class="fig-target" x="380" y="250" text-anchor="middle">3.5% by month 6</text>
+
+        
+        <rect class="card" x="12" y="100" width="100" height="48" rx="10"></rect>
+        <text class="fig-label" x="62" y="120" text-anchor="middle">More</text>
+        <text class="fig-label" x="62" y="138" text-anchor="middle">subscribers</text>
+
+        <rect class="card" x="12" y="154" width="100" height="48" rx="10"></rect>
+        <text class="fig-label" x="62" y="174" text-anchor="middle">More revenue</text>
+        <text class="fig-label" x="62" y="192" text-anchor="middle">per view</text>
+
+        <rect class="card" x="12" y="208" width="100" height="48" rx="10"></rect>
+        <text class="fig-label" x="62" y="228" text-anchor="middle">Keep</text>
+        <text class="fig-label" x="62" y="246" text-anchor="middle">subscribers</text>
+
+        
+        <rect class="card" x="440" y="100" width="108" height="48" rx="10"></rect>
+        <rect class="code-pill" x="456" y="106" width="76" height="20" rx="4"></rect>
+        <text class="fig-code" x="494" y="120" text-anchor="middle">purchase</text>
+        <text class="fig-sub" x="494" y="141" text-anchor="middle">GA4 event</text>
+
+        <rect class="card" x="440" y="154" width="108" height="48" rx="10"></rect>
+        <text class="fig-label" x="494" y="174" text-anchor="middle">Ad network</text>
+        <text class="fig-sub" x="494" y="193" text-anchor="middle">revenue export</text>
+
+        <rect class="card" x="440" y="208" width="108" height="48" rx="10"></rect>
+        <text class="fig-label" x="494" y="228" text-anchor="middle">Subscription</text>
+        <text class="fig-sub" x="494" y="247" text-anchor="middle">system</text>
+
+        
+        <text class="fig-note" x="592" y="96" text-anchor="middle">Tracked, but</text>
+        <text class="fig-note" x="592" y="112" text-anchor="middle">not used</text>
+        <g class="sq-noise">
+          <rect x="560" y="244" width="16" height="16" rx="4"></rect>
+          <rect x="560" y="220" width="16" height="16" rx="4"></rect>
+          <rect x="560" y="196" width="16" height="16" rx="4"></rect>
+          <rect x="560" y="172" width="16" height="16" rx="4"></rect>
+          <rect x="584" y="244" width="16" height="16" rx="4"></rect>
+          <rect x="584" y="220" width="16" height="16" rx="4"></rect>
+          <rect x="584" y="196" width="16" height="16" rx="4"></rect>
+          <rect x="584" y="172" width="16" height="16" rx="4"></rect>
+          <rect x="584" y="148" width="16" height="16" rx="4"></rect>
+          <rect x="584" y="124" width="16" height="16" rx="4"></rect>
+          <rect x="608" y="244" width="16" height="16" rx="4"></rect>
+          <rect x="608" y="220" width="16" height="16" rx="4"></rect>
+          <rect x="608" y="196" width="16" height="16" rx="4"></rect>
+          <rect x="608" y="172" width="16" height="16" rx="4"></rect>
+          <rect x="608" y="148" width="16" height="16" rx="4"></rect>
+        </g>
+      </svg>
+      <figcaption class="caption">Each plank is one KPI with its target. In the full plan, every KPI also gets its segments and data source, as in the table above. Sample data.</figcaption>
+    </figure>16:["$","div","8",{"className":"oi-legacy","data-legacy-label":"Figure: Each plank is one KPI with its target. In the full plan, eve","dangerouslySetInnerHTML":{"__html":"$6b"}}]
+17:["$","span","9",{"id":"why-plan","className":"oi-anchor","aria-hidden":"true"}]
+18:["$","h2","10",{"children":["Why you need a measurement plan (before you track anything)"]}]
+19:["$","p","11",{"children":["Most analytics problems start with a missing definition. Every team reports its own numbers correctly, but nobody has agreed on what the numbers are for. Without that agreement, four failures usually show up."]}]
+6c:T4e0,<div class="failure">
+      <h3><span class="num">01</span>Tracking everything, learning nothing</h3>
+      <p>Dashboards fill with metrics nobody asked for: scroll depth, footer clicks, time on the cookie banner. On their own, none of them answers a business question.</p>
+
+      <div class="dashboard-wrapper">
+        <div class="dashboard-panel">
+          <div class="panel-header">Your dashboard</div>
+          <div class="tiles-container">
+            <div class="tile tile-revenue">
+              <div class="tile-label">Revenue</div>
+              <div class="tile-value">$48,200</div>
+              <div class="tile-subtext">this month</div>
+            </div>
+            <div class="tile tile-footer">
+              <div class="tile-label">Footer<br />clicks</div>
+              <div class="tile-value">1,284</div>
+              <div class="tile-subtext">no goal</div>
+            </div>
+          </div>
+          <div class="panel-footer">Same size. Same row.<br />Same apparent weight.</div>
+        </div>
+      </div>
+
+      <p class="fix"><strong>What a plan does:</strong> it lists only the metrics that answer a named question. Everything else is out of scope until a question demands it.</p>
+    </div>1a:["$","div","12",{"className":"oi-legacy","data-legacy-label":"Failure 01 card","dangerouslySetInnerHTML":{"__html":"$6c"}}]
+6d:T50a,<div class="failure">
+      <h3><span class="num">02</span>Messy data</h3>
+      <p>Say one reader subscribes after reading a single article. Three teams record that moment, each in its own vocabulary.</p>
+
+      <div class="messy-data-grid">
+        <div class="messy-col">
+          <span class="messy-lbl">Content report</span>
+          <code class="code">/politics/budget-vote</code>
+        </div>
+        <div class="messy-col">
+          <span class="messy-lbl">Analytics report</span>
+          <code class="code">subscribe_success</code>
+        </div>
+        <div class="messy-col">
+          <span class="messy-lbl">Subscription system</span>
+          <code class="code">sub_complete</code>
+          <code class="code">article_id: 4821</code>
+        </div>
+      </div>
+
+      <p>Matching <code class="code">subscribe_success</code> to <code class="code">sub_complete</code> needs a hand-built mapping. Matching the URL to <code class="code">4821</code> needs a database lookup. Until someone builds both, every “which articles drive subscriptions?” question becomes a manual spreadsheet job.</p>
+
+      <p class="fix"><strong>What a plan does:</strong> it fixes event names, parameter names and join keys before anything is tagged.</p>
+    </div>1b:["$","div","13",{"className":"oi-legacy","data-legacy-label":"Failure 02 card","dangerouslySetInnerHTML":{"__html":"$6d"}}]
+6e:T8f0,<div class="failure">
+      <h3><span class="num">03</span>Misalignment between teams</h3>
+
+      <p>Imagine a writer whose goal is traffic, while the business needs subscribers. To know which articles actually drive subscriptions, the analytics team has to join pageview data with subscription data. If nobody agrees that this join matters, nobody builds it, and the business gets no clear answer.</p>
+
+      <p>This is common in news. In a <a href="https://www.niemanlab.org/2019/10/one-subscriber-or-48000-pageviews-why-every-journalist-should-know-the-unit-economics-of-their-content/">2019 Nieman Lab piece</a>, reader-revenue adviser Matt Skibinski described asking publishers for basic metrics and finding them split across teams. Ad, subscription and newsroom staff each watched their own numbers, and “nobody was looking at these metrics together.”</p>
+
+      <p>Why does that matter? Look at the unit economics from one metro paper in his case study:</p>
+
+      <div class="stat-inline">
+        <div>
+          <span class="val">$345</span>
+          <span class="lbl">Lifetime value of one subscriber</span>
+        </div>
+        <span class="eq">≈</span>
+        <div>
+          <span class="val">48,000</span>
+          <span class="lbl">additional programmatic pageviews</span>
+        </div>
+      </div>
+
+      <p>A new subscriber was worth $345 over their lifetime. Extra pageviews earned about $7.16 per 1,000, because the paper’s direct-sold ads weren’t selling out, so any additional traffic went to programmatic ads. One subscriber was therefore worth roughly 48,000 additional pageviews. (The paper noted its lifetime-value figure may run high. At a more typical $217, the figure is still about 30,000.)</p>
+
+      <p>Now picture two articles (a hypothetical): a clickbait piece with 100,000 pageviews and no subscribers, and a niche piece with 100 pageviews that brought in 2 subscribers. If the writer only sees traffic, the first looks like a win. By revenue, the second is worth about 96,000 pageviews.</p>
+
+      <p class="fix"><strong>What a plan does:</strong> each team’s report is accurate, but no report is the business’s answer. A plan makes that gap visible before it becomes a quarterly argument.</p>
+    </div>1c:["$","div","14",{"className":"oi-legacy","data-legacy-label":"Failure 03 card","dangerouslySetInnerHTML":{"__html":"$6e"}}]
+1d:["$","div","15",{"className":"oi-legacy","data-legacy-label":"Failure 04 card","dangerouslySetInnerHTML":{"__html":"<div class=\"failure\">\r\n      <h3><span class=\"num\">04</span>Wasted developer time</h3>\r\n      <p>Every campaign triggers a new “can you just add this tag?” request, and each one waits for a sprint. In spring, marketing asks for a <code class=\"code\">promo_click</code> event on a sale banner. By autumn, a new campaign needs the same thing and gets <code class=\"code\">cta_click_fall</code>, with different parameters. The two can’t be compared, so a developer re-tags both.</p>\r\n      <p class=\"fix\"><strong>What a plan does:</strong> it turns one-off requests into a fixed event spec, with one name per action, reused by every campaign.</p>\r\n    </div>"}}]
+1e:["$","p","16",{"children":["All four failures come from one missing agreement about ",["$","mark","1",{"className":"hl","children":"what the data is for"}],". A measurement plan is that agreement, and the rest of this guide shows how to build one."]}]
+1f:["$","span","17",{"id":"how-to-build-section","className":"oi-anchor","aria-hidden":"true"}]
+20:["$","span","18",{"id":"how-to-build","className":"oi-anchor","aria-hidden":"true"}]
+21:["$","h2","19",{"children":["How to build an analytics measurement plan"]}]
+22:["$","div","20",{"className":"lede","children":[["$","p","0",{"children":["Failure 03 showed an article with 100 pageviews outearning one with 100,000. Here is how to build the plan that ",["$","mark","1",{"className":"hl","children":"shows you that every week"}],"."]}]]}]
+23:["$","p","21",{"children":["The worked example is the same local news site (invented site, sample data). Its plan has six layers:"]}]
+6f:T4d9,<ol class="ladder" aria-label="The six layers of the worked example">
+      <li><span class="ladder-num">01</span><div><span class="ladder-label">Business objective</span><span class="ladder-title">Grow revenue from ads and subscriptions combined</span></div></li>
+      <li><span class="ladder-num">02</span><div><span class="ladder-label">Strategy</span><span class="ladder-title">Publish more of what earns, raise ad yield, keep subscribers longer</span></div></li>
+      <li><span class="ladder-num">03</span><div><span class="ladder-label">KPIs</span><span class="ladder-title">Subscription rate, RPM, monthly churn rate</span></div></li>
+      <li><span class="ladder-num">04</span><div><span class="ladder-label">Targets</span><span class="ladder-title">+20% combined monthly revenue in six months</span></div></li>
+      <li><span class="ladder-num">05</span><div><span class="ladder-label">Segments</span><span class="ladder-title">Traffic source, section, new vs. returning, device</span></div></li>
+      <li><span class="ladder-num">06</span><div><span class="ladder-label">Sources and events</span><span class="ladder-title">One source per number, joined on <code class="code">page_path</code></span></div></li>
+    </ol>24:["$","div","22",{"className":"oi-legacy","data-legacy-label":"Six-layer measurement-plan ladder","dangerouslySetInnerHTML":{"__html":"$6f"}}]
+25:["$","h3","23",{"children":["1. Define the business objective"]}]
+26:["$","div","24",{"className":"example","children":[["$","span",null,{"className":"example-label","children":"Example"}],[["$","p","0",{"children":["Grow revenue from ads and subscriptions combined."]}]]]}]
+27:["$","p","25",{"children":["Write it so anyone in the company would recognise it. If pageviews doubled while revenue stayed flat, this objective would have failed."]}]
+28:["$","h3","26",{"children":["2. Choose strategies along the reader journey"]}]
+29:["$","div","27",{"className":"oi-legacy","data-legacy-label":"Reader journey strip","dangerouslySetInnerHTML":{"__html":"<div class=\"journey\" aria-label=\"Reader journey\">\r\n      <span class=\"stage\">Arrive</span><span class=\"arrow\">→</span>\r\n      <span class=\"stage\">Engage</span><span class=\"arrow\">→</span>\r\n      <span class=\"stage\">Convert</span><span class=\"arrow\">→</span>\r\n      <span class=\"stage\">Earn</span><span class=\"arrow\">→</span>\r\n      <span class=\"stage\">Retain</span>\r\n    </div>"}}]
+2a:["$","$1","28",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c82142a",{"scope":"col","children":"Strategy"}],["$","th","6b26a0e4ffd7cdb54c82142b",{"scope":"col","children":"Stage"}],["$","th","6b26a0e4ffd7cdb54c82142c",{"scope":"col","children":"KPI it should move"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c821430",{"children":[["$","td","6b26a0e4ffd7cdb54c82142a",{"data-label":"Strategy","children":[["$","$1","r0c0-0",{"children":[null,["Commission more articles that bring in subscribers"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82142b",{"data-label":"Stage","children":[["$","$1","r0c1-0",{"children":[null,["Convert"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82142c",{"data-label":"KPI","children":[["$","$1","r0c2-0",{"children":[null,["Subscription rate"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821434",{"children":[["$","td","6b26a0e4ffd7cdb54c82142a",{"data-label":"Strategy","children":[["$","$1","r1c0-0",{"children":[null,["Raise ad yield on high-traffic, low-revenue pages"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82142b",{"data-label":"Stage","children":[["$","$1","r1c1-0",{"children":[null,["Earn"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82142c",{"data-label":"KPI","children":[["$","$1","r1c2-0",{"children":[null,["RPM"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821438",{"children":[["$","td","6b26a0e4ffd7cdb54c82142a",{"data-label":"Strategy","children":[["$","$1","r2c0-0",{"children":[null,["Keep subscribers longer"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82142b",{"data-label":"Stage","children":[["$","$1","r2c1-0",{"children":[null,["Retain"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82142c",{"data-label":"KPI","children":[["$","$1","r2c2-0",{"children":[null,["Monthly churn rate"]]}]]}]]}]]}]]}],null]}]
+2b:["$","p","29",{"children":["If a strategy has no KPI next to it, nobody can say whether it worked."]}]
+2c:["$","h3","30",{"children":["3. Pick KPIs and supporting metrics"]}]
+2d:["$","p","31",{"children":["KPIs get targets and go to management. Supporting metrics explain why a KPI moved."]}]
+2e:["$","$1","32",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c821439",{"scope":"col","children":"Stage"}],["$","th","6b26a0e4ffd7cdb54c82143a",{"scope":"col","children":"Metrics"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c82143d",{"children":[["$","td","6b26a0e4ffd7cdb54c821439",{"data-label":"Stage","children":[["$","$1","r0c0-0",{"children":[null,["Arrive"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82143a",{"data-label":"Metrics","children":[["$","$1","r0c1-0",{"children":[null,["Search clicks, users, sessions, traffic source"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821440",{"children":[["$","td","6b26a0e4ffd7cdb54c821439",{"data-label":"Stage","children":[["$","$1","r1c0-0",{"children":[null,["Engage"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82143a",{"data-label":"Metrics","children":[["$","$1","r1c1-0",{"children":[null,["Engagement rate, scroll depth"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821443",{"children":[["$","td","6b26a0e4ffd7cdb54c821439",{"data-label":"Stage","children":[["$","$1","r2c0-0",{"children":[null,["Convert"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82143a",{"data-label":"Metrics","children":[["$","$1","r2c1-0",{"children":[null,[["$","span","r2c1-0-0",{"className":"pill pill-kpi","children":"KPI"}],"Subscription rate, plus newsletter sign-ups"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821446",{"children":[["$","td","6b26a0e4ffd7cdb54c821439",{"data-label":"Stage","children":[["$","$1","r3c0-0",{"children":[null,["Earn"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82143a",{"data-label":"Metrics","children":[["$","$1","r3c1-0",{"children":[null,[["$","span","r3c1-0-0",{"className":"pill pill-kpi","children":"KPI"}],"RPM, plus ad revenue, revenue per article"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821449",{"children":[["$","td","6b26a0e4ffd7cdb54c821439",{"data-label":"Stage","children":[["$","$1","r4c0-0",{"children":[null,["Retain"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82143a",{"data-label":"Metrics","children":[["$","$1","r4c1-0",{"children":[null,[["$","span","r4c1-0-0",{"className":"pill pill-kpi","children":"KPI"}],"Monthly churn rate, plus renewal rate"]]}]]}]]}]]}]]}],["$","p",null,{"className":"caption","children":"RPM = ad revenue per 1,000 pageviews."}]]}]
+2f:["$","p","33",{"children":["Leave out numbers that say nothing about the objective on their own: total views, social likes and bounce rate. In GA4, bounce rate is just the inverse of engagement rate, so it adds nothing once engagement rate is in the plan."]}]
+30:["$","h3","34",{"children":["4. Set a baseline and target for each KPI"]}]
+31:["$","p","35",{"children":["Agree on these before the work starts, so nobody moves the goalposts later."]}]
+32:["$","$1","36",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c82144a",{"scope":"col","children":"KPI"}],["$","th","6b26a0e4ffd7cdb54c82144b",{"scope":"col","className":"num","children":"Baseline"}],["$","th","6b26a0e4ffd7cdb54c82144c",{"scope":"col","className":"num","children":"Month 6"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c821450",{"children":[["$","td","6b26a0e4ffd7cdb54c82144a",{"data-label":"KPI","children":[["$","$1","r0c0-0",{"children":[null,[["$","strong","r0c0-0-0",{"children":"Combined monthly revenue"}]]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144b",{"data-label":"Baseline","className":"num","children":[["$","$1","r0c1-0",{"children":[null,["$$84,000"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144c",{"data-label":"Month 6","className":"num","children":[["$","$1","r0c2-0",{"children":[null,["$$100,800"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821454",{"children":[["$","td","6b26a0e4ffd7cdb54c82144a",{"data-label":"KPI","children":[["$","$1","r1c0-0",{"children":[null,["Subscription rate"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144b",{"data-label":"Baseline","className":"num","children":[["$","$1","r1c1-0",{"children":[null,["0.08%"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144c",{"data-label":"Month 6","className":"num","children":[["$","$1","r1c2-0",{"children":[null,["0.12%"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821458",{"children":[["$","td","6b26a0e4ffd7cdb54c82144a",{"data-label":"KPI","children":[["$","$1","r2c0-0",{"children":[null,["RPM"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144b",{"data-label":"Baseline","className":"num","children":[["$","$1","r2c1-0",{"children":[null,["$$7.10"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144c",{"data-label":"Month 6","className":"num","children":[["$","$1","r2c2-0",{"children":[null,["$$7.60"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c82145c",{"children":[["$","td","6b26a0e4ffd7cdb54c82144a",{"data-label":"KPI","children":[["$","$1","r3c0-0",{"children":[null,["Monthly churn rate"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144b",{"data-label":"Baseline","className":"num","children":[["$","$1","r3c1-0",{"children":[null,["4.5%"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82144c",{"data-label":"Month 6","className":"num","children":[["$","$1","r3c2-0",{"children":[null,["3.5%"]]}]]}]]}]]}]]}],["$","p",null,{"className":"caption","children":"Sample data."}]]}]
+33:["$","h3","37",{"children":["5. Choose segments that change a decision"]}]
+34:["$","$1","38",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c82145d",{"scope":"col","children":"Segment"}],["$","th","6b26a0e4ffd7cdb54c82145e",{"scope":"col","children":"Decision it supports"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c821461",{"children":[["$","td","6b26a0e4ffd7cdb54c82145d",{"data-label":"Segment","children":[["$","$1","r0c0-0",{"children":[null,["Traffic source"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82145e",{"data-label":"Decision","children":[["$","$1","r0c1-0",{"children":[null,["Which channels bring subscribers who renew"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821464",{"children":[["$","td","6b26a0e4ffd7cdb54c82145d",{"data-label":"Segment","children":[["$","$1","r1c0-0",{"children":[null,["Section"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82145e",{"data-label":"Decision","children":[["$","$1","r1c1-0",{"children":[null,["What to commission more of"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821467",{"children":[["$","td","6b26a0e4ffd7cdb54c82145d",{"data-label":"Segment","children":[["$","$1","r2c0-0",{"children":[null,["New vs. returning"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82145e",{"data-label":"Decision","children":[["$","$1","r2c1-0",{"children":[null,["How strict the paywall should be"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c82146a",{"children":[["$","td","6b26a0e4ffd7cdb54c82145d",{"data-label":"Segment","children":[["$","$1","r3c0-0",{"children":[null,["Device"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82145e",{"data-label":"Decision","children":[["$","$1","r3c1-0",{"children":[null,["Whether mobile checkout is losing subscribers"]]}]]}]]}]]}]]}],null]}]
+35:["$","h3","39",{"children":["6. Name a source for every number, then spec the events"]}]
+36:["$","$1","40",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c82146b",{"scope":"col","children":"Metric"}],["$","th","6b26a0e4ffd7cdb54c82146c",{"scope":"col","children":"Source"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c82146f",{"children":[["$","td","6b26a0e4ffd7cdb54c82146b",{"data-label":"Metric","children":[["$","$1","r0c0-0",{"children":[null,["Search clicks"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82146c",{"data-label":"Source","children":[["$","$1","r0c1-0",{"children":[null,["Search Console"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821472",{"children":[["$","td","6b26a0e4ffd7cdb54c82146b",{"data-label":"Metric","children":[["$","$1","r1c0-0",{"children":[null,["Traffic, engagement, scroll depth"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82146c",{"data-label":"Source","children":[["$","$1","r1c1-0",{"children":[null,["GA4"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821475",{"children":[["$","td","6b26a0e4ffd7cdb54c82146b",{"data-label":"Metric","children":[["$","$1","r2c0-0",{"children":[null,["Ad revenue, RPM"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82146c",{"data-label":"Source","children":[["$","$1","r2c1-0",{"children":[null,["Ad network"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821478",{"children":[["$","td","6b26a0e4ffd7cdb54c82146b",{"data-label":"Metric","children":[["$","$1","r3c0-0",{"children":[null,["Subscriptions, renewals, churn"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82146c",{"data-label":"Source","children":[["$","$1","r3c1-0",{"children":[null,["Subscription system"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c82147b",{"children":[["$","td","6b26a0e4ffd7cdb54c82146b",{"data-label":"Metric","children":[["$","$1","r4c0-0",{"children":[null,["Revenue per article"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82146c",{"data-label":"Source","children":[["$","$1","r4c1-0",{"children":[null,[["$","span","r4c1-0-0",{"className":"pill pill-join","children":"Join"}],"GA4 + ad network + subscription system"]]}]]}]]}]]}]]}],null]}]
+37:["$","p","41",{"children":["The subscription system is the source of truth for money. GA4 misses readers who block tracking and never sees renewals or cancellations."]}]
+38:["$","aside","42",{"className":"callout callout-warn","role":"note","children":[["$","span",null,{"className":"callout-label","children":"Warning"}],[["$","p","0",{"children":["GA4’s built-in ",["$","code","1",{"children":"scroll"}]," event only fires at 90% of the page. For 25, 50 and 75%, add a custom event in Google Tag Manager."]}]]]}]
+39:["$","p","43",{"children":["Each event gets one spec, used by every team. That’s the fix for failure 02."]}]
+70:T455,<div class="spec">
+      <div class="spec-head">Event spec · subscription purchase</div>
+      <dl class="spec-body">
+        <div class="spec-row"><dt>Event</dt><dd><code class="code">purchase</code>, marked as a key event</dd></div>
+        <div class="spec-row"><dt>Question</dt><dd>Which articles and sources bring in subscribers?</dd></div>
+        <div class="spec-row"><dt>Trigger</dt><dd>Once per subscription, on confirmation. De-duplicate on <code class="code">transaction_id</code>.</dd></div>
+        <div class="spec-row"><dt>Parameters</dt><dd><code class="code">transaction_id</code> <code class="code">value</code> <code class="code">currency</code> <code class="code">paywall_page_path</code><span class="spec-hint">Register custom parameters as custom dimensions, or they won’t appear in reports.</span></dd></div>
+        <div class="spec-row"><dt>Also store</dt><dd><code class="code">paywall_page_path</code> and UTMs in the subscription system</dd></div>
+        <div class="spec-row"><dt>Owner</dt><dd>Analytics lead and checkout developer</dd></div>
+      </dl>
+    </div>3a:["$","div","44",{"className":"oi-legacy","data-legacy-label":"Event spec card","dangerouslySetInnerHTML":{"__html":"$70"}}]
+3b:["$","h3","45",{"children":["7. Test the plan against real questions"]}]
+3c:["$","p","46",{"children":["List the questions management will ask and check whether the plan can answer them."]}]
+71:T537,<div class="qa">
+      <div class="qa-item">
+        <h4>Which pages earn the most ad revenue?</h4>
+        <dl>
+          <dt>Gap</dt><dd>Many ad networks only report site-wide revenue.</dd>
+          <dt>Fix</dt><dd>Link AdSense to GA4 and use the Publisher ads report, or request a page-level export.</dd>
+        </dl>
+      </div>
+      <div class="qa-item">
+        <h4>Which pages bring the most subscribers?</h4>
+        <dl>
+          <dt>Gap</dt><dd>Without <code class="code">paywall_page_path</code>, a subscription can’t be tied to a page.</dd>
+          <dt>Fix</dt><dd>Implement the event spec above.</dd>
+        </dl>
+      </div>
+      <div class="qa-item">
+        <h4>Which traffic sources bring subscribers who renew?</h4>
+        <dl>
+          <dt>Gap</dt><dd>GA4 never sees renewals, and the subscription system doesn’t know the traffic source.</dd>
+          <dt>Fix</dt><dd>Store UTMs in the subscription system at purchase.</dd>
+        </dl>
+      </div>
+      <div class="qa-item">
+        <h4>Which articles earn ad revenue <em>and</em> bring subscribers?</h4>
+        <dl>
+          <dt>Gap</dt><dd>The data lives in three systems.</dd>
+          <dt>Fix</dt><dd>Join them on one shared key: <code class="code">page_path</code>.</dd>
+        </dl>
+      </div>
+    </div>3d:["$","div","47",{"className":"oi-legacy","data-legacy-label":"Test-the-plan questions","dangerouslySetInnerHTML":{"__html":"$71"}}]
+3e:["$","div","48",{"className":"oi-legacy","data-legacy-label":"Warehouse join pipeline diagram","dangerouslySetInnerHTML":{"__html":"<div class=\"pipe\" role=\"img\" aria-label=\"GA4, the ad network and the subscription system feed a warehouse, which joins them on page_path to produce a value-per-article report.\">\r\n      <div class=\"pipe-col\">\r\n        <div class=\"pipe-box\"><strong>GA4</strong><span>Views per page</span></div>\r\n        <div class=\"pipe-box\"><strong>Ad network</strong><span>Revenue per page</span></div>\r\n        <div class=\"pipe-box\"><strong>Subscription system</strong><span>Purchases per page</span></div>\r\n      </div>\r\n      <span class=\"pipe-arrow\" aria-hidden=\"true\">→</span>\r\n      <div class=\"pipe-box\"><strong>Warehouse</strong><span>Joins all three on</span><span class=\"key-pill\">page_path</span></div>\r\n      <span class=\"pipe-arrow\" aria-hidden=\"true\">→</span>\r\n      <div class=\"pipe-box pipe-focus\"><strong>Report</strong><span>Value per article</span></div>\r\n    </div>\n<p class=\"caption\">The join key is decided before any data is collected.</p>"}}]
+3f:["$","$1","49",{"children":[["$","div",null,{"className":"codeblock","children":[["$","div",null,{"className":"codeblock-head","children":[["$","span",null,{"className":"lang","children":"SQL"}],["$","span",null,{"className":"file","children":"content_value_per_article.sql"}],null]}],["$","pre",null,{"children":["$","code",null,{"children":[["$","$1","0",{"children":[["$","span",null,{"className":"line","children":[["$","span","l0-0",{"className":"c","children":"-- Content value per article: views + ad revenue + subscriptions"}]]}],"\n"]}],["$","$1","1",{"children":[["$","span",null,{"className":"line","children":[["$","span","l1-0",{"className":"k","children":"SELECT"}]]}],"\n"]}],["$","$1","2",{"children":[["$","span",null,{"className":"line","children":[["$","$1","l2-0",{"children":"  "}],["$","$1","l2-1",{"children":"v"}],["$","$1","l2-2",{"children":"."}],["$","$1","l2-3",{"children":"page_path"}],["$","$1","l2-4",{"children":","}]]}],"\n"]}],["$","$1","3",{"children":[["$","span",null,{"className":"line","children":[["$","$1","l3-0",{"children":"  "}],["$","$1","l3-1",{"children":"v"}],["$","$1","l3-2",{"children":"."}],["$","$1","l3-3",{"children":"pageviews"}],["$","$1","l3-4",{"children":","}]]}],"\n"]}],["$","$1","4",{"children":[["$","span",null,{"className":"line","children":[["$","$1","l4-0",{"children":"  "}],["$","$1","l4-1",{"children":"r"}],["$","$1","l4-2",{"children":"."}],["$","$1","l4-3",{"children":"ad_revenue"}],["$","$1","l4-4",{"children":","}]]}],"\n"]}],["$","$1","5",{"children":[["$","span",null,{"className":"line","children":[["$","$1","l5-0",{"children":"  "}],["$","span","l5-1",{"className":"f","children":"ROUND"}],["$","$1","l5-2",{"children":"("}],["$","span","l5-3",{"className":"f","children":"SAFE_DIVIDE"}],["$","$1","l5-4",{"children":"("}],["$","$1","l5-5",{"children":"r"}],["$","$1","l5-6",{"children":"."}],["$","$1","l5-7",{"children":"ad_revenue"}],["$","$1","l5-8",{"children":", "}],["$","$1","l5-9",{"children":"v"}],["$","$1","l5-10",{"children":"."}],["$","$1","l5-11",{"children":"pageviews"}],["$","$1","l5-12",{"children":") * "}],["$","span","l5-13",{"className":"n","children":"1000"}],["$","$1","l5-14",{"children":", "}],["$","span","l5-15",{"className":"n","children":"2"}],["$","$1","l5-16",{"children":") "}],["$","span","l5-17",{"className":"k","children":"AS"}],["$","$1","l5-18",{"children":" "}],["$","$1","l5-19",{"children":"rpm"}],["$","$1","l5-20",{"children":","}]]}],"\n"]}],["$","$1","6",{"children":[["$","span",null,{"className":"line","children":[["$","$1","l6-0",{"children":"  "}],["$","span","l6-1",{"className":"f","children":"COALESCE"}],["$","$1","l6-2",{"children":"("}],["$","$1","l6-3",{"children":"s"}],["$","$1","l6-4",{"children":"."}],["$","$1","l6-5",{"children":"new_subscribers"}],["$","$1","l6-6",{"children":", "}],["$","span","l6-7",{"className":"n","children":"0"}],["$","$1","l6-8",{"children":") "}],["$","span","l6-9",{"className":"k","children":"AS"}],["$","$1","l6-10",{"children":" "}],["$","$1","l6-11",{"children":"new_subscribers"}]]}],"\n"]}],["$","$1","7",{"children":[["$","span",null,{"className":"line","children":[["$","span","l7-0",{"className":"k","children":"FROM"}],["$","$1","l7-1",{"children":" "}],["$","$1","l7-2",{"children":"analytics"}],["$","$1","l7-3",{"children":"."}],["$","$1","l7-4",{"children":"pageviews_by_page"}],["$","$1","l7-5",{"children":" "}],["$","span","l7-6",{"className":"k","children":"AS"}],["$","$1","l7-7",{"children":" "}],["$","$1","l7-8",{"children":"v"}]]}],"\n"]}],["$","$1","8",{"children":[["$","span",null,{"className":"line","children":[["$","span","l8-0",{"className":"k","children":"LEFT"}],["$","$1","l8-1",{"children":" "}],["$","span","l8-2",{"className":"k","children":"JOIN"}],["$","$1","l8-3",{"children":" "}],["$","$1","l8-4",{"children":"adnetwork"}],["$","$1","l8-5",{"children":"."}],["$","$1","l8-6",{"children":"revenue_by_page"}],["$","$1","l8-7",{"children":" "}],["$","span","l8-8",{"className":"k","children":"AS"}],["$","$1","l8-9",{"children":" "}],["$","$1","l8-10",{"children":"r"}]]}],"\n"]}],["$","$1","9",{"children":[["$","span",null,{"className":"line","children":[["$","$1","l9-0",{"children":"  "}],["$","span","l9-1",{"className":"k","children":"ON"}],["$","$1","l9-2",{"children":" "}],["$","$1","l9-3",{"children":"r"}],["$","$1","l9-4",{"children":"."}],["$","$1","l9-5",{"children":"page_path"}],["$","$1","l9-6",{"children":" = "}],["$","$1","l9-7",{"children":"v"}],["$","$1","l9-8",{"children":"."}],["$","$1","l9-9",{"children":"page_path"}],["$","$1","l9-10",{"children":"  "}],["$","span","l9-11",{"className":"c","children":"-- the join key, decided up front"}]]}],"\n"]}],["$","$1","10",{"children":[["$","span",null,{"className":"line","children":[["$","span","l10-0",{"className":"k","children":"LEFT"}],["$","$1","l10-1",{"children":" "}],["$","span","l10-2",{"className":"k","children":"JOIN"}],["$","$1","l10-3",{"children":" "}],["$","$1","l10-4",{"children":"subscriptions"}],["$","$1","l10-5",{"children":"."}],["$","$1","l10-6",{"children":"purchases_by_page"}],["$","$1","l10-7",{"children":" "}],["$","span","l10-8",{"className":"k","children":"AS"}],["$","$1","l10-9",{"children":" "}],["$","$1","l10-10",{"children":"s"}]]}],"\n"]}],["$","$1","11",{"children":[["$","span",null,{"className":"line","children":[["$","$1","l11-0",{"children":"  "}],["$","span","l11-1",{"className":"k","children":"ON"}],["$","$1","l11-2",{"children":" "}],["$","$1","l11-3",{"children":"s"}],["$","$1","l11-4",{"children":"."}],"$L72","$L73","$L74","$L75","$L76"]}],"\n"]}],"$L77"]}]}]]}],"$L78"]}]
+40:["$","p","50",{"children":["Most gaps are missing joins, not missing metrics."]}]
+41:["$","h3","51",{"children":["8. Check that the plan works"]}]
+42:["$","div","52",{"className":"oi-legacy","data-legacy-label":"Measurement-plan checklist","dangerouslySetInnerHTML":{"__html":"<ul class=\"checklist\">\r\n      <li>Every question maps to a metric, and every metric to a source.</li>\r\n      <li>Every KPI has a baseline, target and deadline.</li>\r\n      <li>Join keys are formatted identically in every system.</li>\r\n      <li>GA4 purchases are within a few per cent of the subscription system.</li>\r\n      <li>Your payment provider doesn’t appear as a traffic source.</li>\r\n    </ul>"}}]
+43:["$","h4","53",{"children":["Expected output"]}]
+44:["$","$1","54",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c82147c",{"scope":"col","children":"page_path"}],["$","th","6b26a0e4ffd7cdb54c82147d",{"scope":"col","className":"num","children":"Pageviews"}],["$","th","6b26a0e4ffd7cdb54c82147e",{"scope":"col","className":"num","children":"Ad revenue"}],["$","th","6b26a0e4ffd7cdb54c82147f",{"scope":"col","className":"num","children":"RPM"}],["$","th","6b26a0e4ffd7cdb54c821480",{"scope":"col","className":"num","children":"New subs"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c821486",{"children":[["$","td","6b26a0e4ffd7cdb54c82147c",{"data-label":"page_path","children":[["$","$1","r0c0-0",{"children":[null,[["$","code","r0c0-0-0",{"className":"code","children":"/snow-photos-today"}]]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147d",{"data-label":"Pageviews","className":"num","children":[["$","$1","r0c1-0",{"children":[null,["120,000"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147e",{"data-label":"Ad revenue","className":"num","children":[["$","$1","r0c2-0",{"children":[null,["$$732.00"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147f",{"data-label":"RPM","className":"num","children":[["$","$1","r0c3-0",{"children":[null,["$$6.10"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821480",{"data-label":"New subs","className":"num","children":[["$","$1","r0c4-0",{"children":[null,["0"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c82148c",{"children":[["$","td","6b26a0e4ffd7cdb54c82147c",{"data-label":"page_path","children":[["$","$1","r1c0-0",{"children":[null,[["$","code","r1c0-0-0",{"className":"code","children":"/mortgage-guide"}]]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147d",{"data-label":"Pageviews","className":"num","children":[["$","$1","r1c1-0",{"children":[null,["9,000"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147e",{"data-label":"Ad revenue","className":"num","children":[["$","$1","r1c2-0",{"children":[null,["$$75.60"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147f",{"data-label":"RPM","className":"num","children":[["$","$1","r1c3-0",{"children":[null,["$$8.40"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821480",{"data-label":"New subs","className":"num","children":[["$","$1","r1c4-0",{"children":[null,["14"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c821492",{"children":[["$","td","6b26a0e4ffd7cdb54c82147c",{"data-label":"page_path","children":[["$","$1","r2c0-0",{"children":[null,[["$","code","r2c0-0-0",{"className":"code","children":"/local-election-explainer"}]]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147d",{"data-label":"Pageviews","className":"num","children":[["$","$1","r2c1-0",{"children":[null,["3,200"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147e",{"data-label":"Ad revenue","className":"num","children":[["$","$1","r2c2-0",{"children":[null,["$$23.04"]]}]]}],["$","td","6b26a0e4ffd7cdb54c82147f",{"data-label":"RPM","className":"num","children":[["$","$1","r2c3-0",{"children":[null,["$$7.20"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821480",{"data-label":"New subs","className":"num","children":[["$","$1","r2c4-0",{"children":[null,["9"]]}]]}]]}]]}]]}],null]}]
+45:["$","p","55",{"children":["The most-viewed article brought in no subscribers. The mortgage guide had under a tenth of the views and brought in fourteen."]}]
+46:["$","h4","56",{"children":["Common mistakes"]}]
+47:["$","div","57",{"className":"oi-legacy","data-legacy-label":"Common mistakes list","dangerouslySetInnerHTML":{"__html":"<div class=\"mistake\">\r\n      <strong>Mismatched join keys.</strong>\r\n      <code class=\"code\">/mortgage-guide</code> and <code class=\"code\">/mortgage-guide/</code> are different to a database. Normalise paths first.\r\n    </div>\n<div class=\"mistake\">\r\n      <strong>Payment provider as a referral.</strong>\r\n      Add its domain under <em>List unwanted referrals</em> in your GA4 tag settings.\r\n    </div>\n<div class=\"mistake\">\r\n      <strong>Expecting an exact match.</strong>\r\n      Small gaps between GA4 and other systems are normal. Large ones mean broken tracking.\r\n    </div>"}}]
+48:["$","h3","58",{"children":["Same layers, different business"]}]
+49:["$","$1","59",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c821493",{"scope":"col","children":"Stage"}],["$","th","6b26a0e4ffd7cdb54c821494",{"scope":"col","children":"News site"}],["$","th","6b26a0e4ffd7cdb54c821495",{"scope":"col","children":"Online shop"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c821499",{"children":[["$","td","6b26a0e4ffd7cdb54c821493",{"data-label":"Stage","children":[["$","$1","r0c0-0",{"children":[null,["Convert"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821494",{"data-label":"News site","children":[["$","$1","r0c1-0",{"children":[null,["Subscription"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821495",{"data-label":"Online shop","children":[["$","$1","r0c2-0",{"children":[null,["Purchase, cart abandonment"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c82149d",{"children":[["$","td","6b26a0e4ffd7cdb54c821493",{"data-label":"Stage","children":[["$","$1","r1c0-0",{"children":[null,["Earn"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821494",{"data-label":"News site","children":[["$","$1","r1c1-0",{"children":[null,["Ads + subscriptions"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821495",{"data-label":"Online shop","children":[["$","$1","r1c2-0",{"children":[null,["Net sales, average order value"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214a1",{"children":[["$","td","6b26a0e4ffd7cdb54c821493",{"data-label":"Stage","children":[["$","$1","r2c0-0",{"children":[null,["Retain"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821494",{"data-label":"News site","children":[["$","$1","r2c1-0",{"children":[null,["Renewal rate"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821495",{"data-label":"Online shop","children":[["$","$1","r2c2-0",{"children":[null,["Repeat purchase rate"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214a5",{"children":[["$","td","6b26a0e4ffd7cdb54c821493",{"data-label":"Stage","children":[["$","$1","r3c0-0",{"children":[null,["Join key"]]}]]}],["$","td","6b26a0e4ffd7cdb54c821494",{"data-label":"News site","children":[["$","$1","r3c1-0",{"children":[null,[["$","code","r3c1-0-0",{"className":"code","children":"page_path"}]]]}]]}],["$","td","6b26a0e4ffd7cdb54c821495",{"data-label":"Online shop","children":[["$","$1","r3c2-0",{"children":[null,[["$","code","r3c2-0-0",{"className":"code","children":"customer_id"}]]]}]]}]]}]]}]]}],null]}]
+4a:["$","p","60",{"children":["Whatever the business, every number in the plan should trace back to the objective, come from a named source, and answer a real question. Review the plan every quarter, and remove any metric nobody has used since the last review."]}]
+4b:["$","span","61",{"id":"vs-tracking","className":"oi-anchor","aria-hidden":"true"}]
+4c:["$","h2","62",{"children":["Measurement plan vs. tracking plan"]}]
+4d:["$","p","63",{"children":["A measurement plan decides what the business needs to know. A tracking plan tells developers exactly how to collect it. You need both, and you write them in that order."]}]
+79:T1261,<figure class="figure" aria-label="The measurement plan bridge, with one plank zoomed into as a tracking-plan blueprint.">
+      <div class="zm-grid">
+
+        <div class="zm-mini">
+          <svg viewBox="0 0 260 220" role="img" aria-label="The measurement plan bridge, shown small, with the subscription rate plank circled.">
+            <path class="zm-bank" d="M0,120 H40 C43,145 38,170 41,200 H0 Z"></path>
+            <path class="zm-line" d="M0,120 H40 C43,145 38,170 41,200"></path>
+            <path class="zm-bank" d="M200,120 H160 C157,145 162,170 159,200 H200 Z"></path>
+            <path class="zm-line" d="M200,120 H160 C157,145 162,170 159,200"></path>
+            <path class="zm-line" d="M40,180 Q100,124 160,180"></path>
+            <path class="zm-line" d="M70,120 V159 M100,120 V152 M130,120 V159"></path>
+            <rect class="zm-shadow" x="44" y="106" width="36" height="16" rx="2"></rect>
+            <rect class="zm-shadow" x="84" y="106" width="36" height="16" rx="2"></rect>
+            <rect class="zm-shadow" x="124" y="106" width="36" height="16" rx="2"></rect>
+            <rect class="zm-plank" x="42" y="104" width="36" height="16" rx="2"></rect>
+            <rect class="zm-plank" x="82" y="104" width="36" height="16" rx="2"></rect>
+            <rect class="zm-plank-on" x="122" y="104" width="36" height="16" rx="2"></rect>
+            <text class="zm-t-strong" x="140" y="48" text-anchor="middle">Subscription rate</text>
+            <text class="zm-t-soft" x="140" y="61" text-anchor="middle">0.12% by month 6</text>
+            <circle class="zm-ring" cx="140" cy="112" r="24"></circle>
+            <g class="zm-connector">
+              <line class="zm-zoom" x1="157" y1="95" x2="260" y2="2"></line>
+              <line class="zm-zoom" x1="157" y1="129" x2="260" y2="218"></line>
+            </g>
+          </svg>
+        </div>
+
+        <p class="zm-cap zm-cmini"><b>Measurement plan</b>Which planks the bridge needs</p>
+
+        <div class="zm-down" aria-hidden="true">↓ zoom in</div>
+
+        <div class="zm-spec">
+          <svg viewBox="0 0 360 220" role="img" aria-label="Blueprint of the subscription rate plank. Its bolts are the event purchase, the parameters paywall_page_path and transaction_id, and the trigger: confirmation page.">
+            <defs>
+              <pattern id="zm-grid-pattern" width="12" height="12" patternUnits="userSpaceOnUse">
+                <path class="zm-gridline" d="M12 0 H0 V12"></path>
+              </pattern>
+            </defs>
+            <rect class="zm-paper" x="1" y="1" width="358" height="218" rx="10"></rect>
+            <rect x="1" y="1" width="358" height="218" rx="10" fill="url(#zm-grid-pattern)"></rect>
+            <rect class="zm-frame" x="1" y="1" width="358" height="218" rx="10"></rect>
+
+            <text class="zm-title" x="18" y="26">SPEC SHEET · ONE PLANK</text>
+
+            <rect class="zm-shadow" x="43" y="98" width="280" height="44" rx="4"></rect>
+            <rect class="zm-plank-on" x="40" y="95" width="280" height="44" rx="4"></rect>
+            <text class="zm-plank-label" x="180" y="122" text-anchor="middle">Subscription rate · 0.12% by month 6</text>
+
+            <line class="zm-leader" x1="90" y1="66" x2="90" y2="90"></line>
+            <circle class="zm-bolt" cx="90" cy="95" r="5"></circle>
+            <text class="zm-kind" x="90" y="46" text-anchor="middle">EVENT</text>
+            <text class="zm-val code" x="90" y="61" text-anchor="middle">purchase</text>
+
+            <line class="zm-leader" x1="230" y1="66" x2="230" y2="90"></line>
+            <circle class="zm-bolt" cx="230" cy="95" r="5"></circle>
+            <text class="zm-kind" x="230" y="46" text-anchor="middle">PARAM</text>
+            <text class="zm-val code" x="230" y="61" text-anchor="middle">paywall_page_path</text>
+
+            <line class="zm-leader" x1="130" y1="144" x2="130" y2="162"></line>
+            <circle class="zm-bolt" cx="130" cy="139" r="5"></circle>
+            <text class="zm-kind" x="130" y="176" text-anchor="middle">PARAM</text>
+            <text class="zm-val code" x="130" y="191" text-anchor="middle">transaction_id</text>
+
+            <line class="zm-leader" x1="270" y1="144" x2="270" y2="162"></line>
+            <circle class="zm-bolt" cx="270" cy="139" r="5"></circle>
+            <text class="zm-kind" x="270" y="176" text-anchor="middle">TRIGGER</text>
+            <text class="zm-val" x="270" y="191" text-anchor="middle">confirmation page</text>
+          </svg>
+        </div>
+
+        <p class="zm-cap zm-cspec"><b>Tracking plan</b>How each plank is built</p>
+
+      </div>
+    </figure>4e:["$","div","64",{"className":"oi-legacy","data-legacy-label":"Figure: The measurement plan bridge, with one plank zoomed into as a tracking-plan blueprint.","dangerouslySetInnerHTML":{"__html":"$79"}}]
+4f:["$","p","65",{"children":["Go back to the bridge. The measurement plan chooses the planks: which KPIs connect your goals to your data, and what target each one has to hit. The tracking plan zooms into one plank and lists everything holding it together: the event name, its parameters, and the moment it fires."]}]
+50:["$","p","66",{"children":["The two are written for different readers. Anyone in the company should be able to read the measurement plan. The tracking plan is a developer’s document, precise enough to implement without guessing."]}]
+51:["$","p","67",{"children":["That’s why the order matters. Write the tracking plan first and you get tags that work but answer nobody’s question. Write the measurement plan first and every tag exists for a reason."]}]
+52:["$","span","68",{"id":"template","className":"oi-anchor","aria-hidden":"true"}]
+53:["$","span","69",{"id":"template-title","className":"oi-anchor","aria-hidden":"true"}]
+54:["$","h2","70",{"children":["Analytics measurement plan template"]}]
+55:["$","p","71",{"children":["The template has one row per KPI and the same layers used in this guide. The first three rows are filled in with the news site example, so you can see a finished plan before you write your own."]}]
+7a:T598,<div class="file">
+      <div class="file-icon" aria-hidden="true">CSV</div>
+      <div>
+        <div class="file-name">analytics-measurement-plan-template.csv</div>
+        <div class="file-meta">12 columns · 3 example rows · opens in Excel, Google Sheets and Numbers</div>
+      </div>
+    </div>
+<div class="sheet" aria-hidden="true">
+      <div class="sheet-scroll">
+        <table>
+          <tr class="colhead"><th></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
+          <tr class="header-row"><td class="rownum">1</td><td>Objective</td><td>Strategy</td><td>Stage</td><td>KPI</td><td>Definition</td></tr>
+          <tr><td class="rownum">2</td><td>Grow ad + subscription revenue</td><td>Commission articles that convert</td><td>Convert</td><td>Subscription rate</td><td>New subscriptions ÷ users, same month</td></tr>
+          <tr><td class="rownum">3</td><td>Grow ad + subscription revenue</td><td>Raise ad yield</td><td>Earn</td><td>RPM</td><td>Ad revenue ÷ pageviews × 1,000</td></tr>
+          <tr><td class="rownum">4</td><td>Grow ad + subscription revenue</td><td>Keep subscribers longer</td><td>Retain</td><td>Monthly churn rate</td><td>Cancelled ÷ subscribers at month start</td></tr>
+          <tr class="empty"><td class="rownum">5</td><td></td><td></td><td></td><td></td><td></td></tr>
+        </table>
+      </div>
+      <span class="sheet-more">+7 columns</span>
+    </div>56:["$","div","72",{"className":"oi-legacy","data-legacy-label":"Template file card and spreadsheet preview","dangerouslySetInnerHTML":{"__html":"$7a"}}]
+57:["$","div","73",{"className":"oi-download","children":[["$","p",null,{"className":"cta-line","children":["$","a",null,{"className":"btn","href":"/api/media/file/analytics-measurement-plan-template.csv","download":"analytics-measurement-plan-template.csv","children":"↓ Download the template"}]}],["$","p",null,{"className":"caption template-note","children":"Free, no sign-up. Delete the example rows once you’ve seen how they work."}]]}]
+58:["$","h3","74",{"children":["How to fill in each column"]}]
+59:["$","$1","75",{"children":[["$","table",null,{"className":"tbl","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th","6b26a0e4ffd7cdb54c8214a6",{"scope":"col","children":"Column"}],["$","th","6b26a0e4ffd7cdb54c8214a7",{"scope":"col","children":"What to write"}],["$","th","6b26a0e4ffd7cdb54c8214a8",{"scope":"col","children":"Example"}]]}]}],["$","tbody",null,{"children":[["$","tr","6b26a0e4ffd7cdb54c8214ac",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r0c0-0",{"children":[null,[["$","span","r0c0-0-0",{"className":"col-letter","children":"A"}],"Objective"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r0c1-0",{"children":[null,["The business outcome in plain words. Repeat it on every row it covers."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r0c2-0",{"children":[null,["Grow revenue from ads and subscriptions combined"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214b0",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r1c0-0",{"children":[null,[["$","span","r1c0-0-0",{"className":"col-letter","children":"B"}],"Strategy"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r1c1-0",{"children":[null,["The change you’ll make to move the objective."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r1c2-0",{"children":[null,["Commission more articles that bring in subscribers"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214b4",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r2c0-0",{"children":[null,[["$","span","r2c0-0-0",{"className":"col-letter","children":"C"}],"Stage"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r2c1-0",{"children":[null,["Arrive, Engage, Convert, Earn or Retain."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r2c2-0",{"children":[null,["Convert"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214b8",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r3c0-0",{"children":[null,[["$","span","r3c0-0-0",{"className":"col-letter","children":"D"}],"KPI"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r3c1-0",{"children":[null,["One number per row."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r3c2-0",{"children":[null,["Subscription rate"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214bc",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r4c0-0",{"children":[null,[["$","span","r4c0-0-0",{"className":"col-letter","children":"E"}],"Definition"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r4c1-0",{"children":[null,["The exact calculation, including the time window. Two people should get the same number from it."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r4c2-0",{"children":[null,["New subscriptions ÷ users, same calendar month"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214c0",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r5c0-0",{"children":[null,[["$","span","r5c0-0-0",{"className":"col-letter","children":"F"}],"Question"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r5c1-0",{"children":[null,["What management will ask. If you can’t write one, delete the row."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r5c2-0",{"children":[null,["Which articles bring in subscribers?"]]}]]}]]}],["$","tr","6b26a0e4ffd7cdb54c8214c4",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r6c0-0",{"children":[null,[["$","span","r6c0-0-0",{"className":"col-letter","children":"G"}],"Baseline"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r6c1-0",{"children":[null,["Today’s value, measured before work starts."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":["$L7b"]}]]}],"$L7c","$L7d","$L7e","$L7f","$L80"]}]]}],null]}]
+5a:["$","aside","76",{"className":"callout callout-tip","role":"note","children":[["$","span",null,{"className":"callout-label","children":"Tip"}],[["$","p","0",{"children":["When you’re done, hand column K to your developer. Every tool, event and JOIN listed there is where your tracking plan starts."]}]]]}]
+5b:["$","span","77",{"id":"faq","className":"oi-anchor","aria-hidden":"true"}]
+5c:["$","span","78",{"id":"faq-title","className":"oi-anchor","aria-hidden":"true"}]
+5d:["$","h2","79",{"children":["Frequently asked questions"]}]
+5e:["$","div","80",{"className":"faq-list","children":[["$","div","6b26a0e4ffd7cdb54c8214d9",{"className":"faq-item","children":[["$","span",null,{"className":"faq-num","aria-hidden":"true","children":"01"}],["$","div",null,{"children":[["$","h3",null,{"className":"faq-q","children":"What are the 5 steps of a measurement plan?"}],["$","div",null,{"className":"faq-a","children":[["$","p","0",{"children":["Most measurement plans follow Avinash Kaushik’s Digital Marketing and Measurement Model, which has five layers:"]}],["$","ol","1",{"className":"list-number","children":[["$","li","0",{"className":"","value":1,"children":["Objectives"]}],["$","li","1",{"className":"","value":2,"children":["Goals"]}],["$","li","2",{"className":"","value":3,"children":["KPIs"]}],["$","li","3",{"className":"","value":4,"children":["Targets"]}],["$","li","4",{"className":"","value":5,"children":["Segments"]}]]}],["$","p","2",{"children":["This guide calls the second layer “strategy” and adds a sixth, data sources and events, because a KPI you can’t collect is a wish. See the ",["$","a","1",{"href":"#how-to-build","children":["step-by-step section"]}]," for each layer with an example."]}]]}]]}]]}],["$","div","6b26a0e4ffd7cdb54c8214da",{"className":"faq-item","children":[["$","span",null,{"className":"faq-num","aria-hidden":"true","children":"02"}],["$","div",null,{"children":[["$","h3",null,{"className":"faq-q","children":"How many KPIs should a measurement plan have?"}],["$","div",null,{"className":"faq-a","children":[["$","p","0",{"children":["As few as you can manage, usually one to three per objective. A useful test: if management can’t name your KPIs from memory, there are too many. Everything else can stay in the plan as a supporting metric, without a target."]}]]}]]}]]}],["$","div","6b26a0e4ffd7cdb54c8214db",{"className":"faq-item","children":[["$","span",null,{"className":"faq-num","aria-hidden":"true","children":"03"}],["$","div",null,{"children":[["$","h3",null,{"className":"faq-q","children":"Is a measurement plan the same as a measurement strategy?"}],["$","div",null,{"className":"faq-a","children":[["$","p","0",{"children":["The terms overlap and are often used interchangeably. When people distinguish them, the strategy is the broader approach: which tools you use, who owns the data, and how often you report. The measurement plan is the concrete document inside that strategy, linking each objective to its KPIs, targets and data sources."]}]]}]]}]]}],["$","div","6b26a0e4ffd7cdb54c8214dc",{"className":"faq-item","children":[["$","span",null,{"className":"faq-num","aria-hidden":"true","children":"04"}],["$","div",null,{"children":[["$","h3",null,{"className":"faq-q","children":"Do I need a measurement plan for GA4?"}],["$","div",null,{"className":"faq-a","children":[["$","p","0",{"children":["Yes. GA4 collects some events automatically, but it can’t know your business questions. You still have to decide which custom events to create, which ones to mark as key events, and which parameters to register as custom dimensions. Without a plan, those decisions get made one request at a time, which is how failures 01 and 04 start."]}]]}]]}]]}],["$","div","6b26a0e4ffd7cdb54c8214dd",{"className":"faq-item","children":[["$","span",null,{"className":"faq-num","aria-hidden":"true","children":"05"}],["$","div",null,{"children":[["$","h3",null,{"className":"faq-q","children":"Is there a free measurement plan template?"}],["$","div",null,{"className":"faq-a","children":[["$","p","0",{"children":["Yes. The ",["$","a","1",{"href":"#template","children":["template in this guide"]}]," is a free CSV that opens in Excel and Google Sheets. It has one row per KPI, twelve columns and three filled-in example rows."]}]]}]]}]]}]]}]
+5f:["$","span","81",{"id":"methods-title","className":"oi-anchor","aria-hidden":"true"}]
+60:["$","aside","82",{"className":"methods","aria-label":"Data and method","children":[["$","h2",null,{"children":"Data and method"}],[["$","p","0",{"children":["The news site is invented. The plan, KPIs, targets, dashboard values, event names and template rows are sample data, meant to show how a plan fits together, not benchmarks for your business."]}],["$","p","1",{"children":["The subscriber and pageview figures in failure 03 are real, from Matt Skibinski’s 2019 case study published by Nieman Lab. The 100-pageview comparison is hypothetical. GA4 interface names change from time to time, so check them in your own account."]}]]]}]
+61:["$","$L81",null,{"children":["$","$67",null,{"name":"Next.MetadataOutlet","children":"$@82"}]}]
+5:300
+72:["$","$1","l11-5",{"children":"page_path"}]
+73:["$","$1","l11-6",{"children":" = "}]
+74:["$","$1","l11-7",{"children":"v"}]
+75:["$","$1","l11-8",{"children":"."}]
+76:["$","$1","l11-9",{"children":"page_path"}]
+77:["$","$1","12",{"children":[["$","span",null,{"className":"line","children":[["$","span","l12-0",{"className":"k","children":"ORDER"}],["$","$1","l12-1",{"children":" "}],["$","span","l12-2",{"className":"k","children":"BY"}],["$","$1","l12-3",{"children":" "}],["$","$1","l12-4",{"children":"new_subscribers"}],["$","$1","l12-5",{"children":" "}],["$","span","l12-6",{"className":"k","children":"DESC"}],["$","$1","l12-7",{"children":";"}]]}],null]}]
+78:["$","p",null,{"className":"caption","children":"BigQuery syntax. Table names are examples; your schema will differ."}]
+7b:["$","$1","r6c2-0",{"children":[null,["0.08%"]]}]
+7c:["$","tr","6b26a0e4ffd7cdb54c8214c8",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r7c0-0",{"children":[null,[["$","span","r7c0-0-0",{"className":"col-letter","children":"H"}],"Target"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r7c1-0",{"children":[null,["The value that counts as success."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r7c2-0",{"children":[null,["0.12%"]]}]]}]]}]
+7d:["$","tr","6b26a0e4ffd7cdb54c8214cc",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r8c0-0",{"children":[null,[["$","span","r8c0-0-0",{"className":"col-letter","children":"I"}],"Deadline"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r8c1-0",{"children":[null,["When the target must be hit."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r8c2-0",{"children":[null,["End of month 6"]]}]]}]]}]
+7e:["$","tr","6b26a0e4ffd7cdb54c8214d0",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r9c0-0",{"children":[null,[["$","span","r9c0-0-0",{"className":"col-letter","children":"J"}],"Segments"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r9c1-0",{"children":[null,["Only cuts that would change a decision."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r9c2-0",{"children":[null,["Traffic source; section; device"]]}]]}]]}]
+7f:["$","tr","6b26a0e4ffd7cdb54c8214d4",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r10c0-0",{"children":[null,[["$","span","r10c0-0-0",{"className":"col-letter","children":"K"}],"Data source"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r10c1-0",{"children":[null,["The tool, with the event in brackets. If it needs two tools, write JOIN. List the source of truth (SOT) first."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r10c2-0",{"children":[null,["JOIN: Subscription system (SOT) + GA4 (users, purchase)"]]}]]}]]}]
+80:["$","tr","6b26a0e4ffd7cdb54c8214d8",{"children":[["$","td","6b26a0e4ffd7cdb54c8214a6",{"data-label":"Column","children":[["$","$1","r11c0-0",{"children":[null,[["$","span","r11c0-0-0",{"className":"col-letter","children":"L"}],"Owner"]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a7",{"data-label":"What to write","children":[["$","$1","r11c1-0",{"children":[null,["One person responsible for the number."]]}]]}],["$","td","6b26a0e4ffd7cdb54c8214a8",{"data-label":"Example","className":"muted","children":[["$","$1","r11c2-0",{"children":[null,["Analytics lead"]]}]]}]]}]
+82:null
+6a:true
+5:C
+69:0
+7:"$undefined"
+4:"$undefined"
+68:"$undefined"
+62:"$undefined"

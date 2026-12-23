@@ -1,0 +1,7 @@
+﻿Objective,Strategy,Stage,KPI,Definition,Question it answers,Baseline,Target,Deadline,Segments,Data source,Owner
+Grow revenue from ads and subscriptions combined,Commission more articles that bring in subscribers,Convert,Subscription rate,"New subscriptions ÷ users, same calendar month",Which articles bring in subscribers?,0.08%,0.12%,End of month 6,Traffic source; section; device,"JOIN: Subscription system (SOT) + GA4 (users, purchase)",Analytics lead
+Grow revenue from ads and subscriptions combined,"Raise ad yield on high-traffic, low-revenue pages",Earn,RPM,"Ad revenue ÷ pageviews × 1,000, content pages only",Which pages earn the least per visit?,$7.10,$7.60,End of month 6,Section; traffic source,Ad network,Ad operations lead
+Grow revenue from ads and subscriptions combined,Keep subscribers longer,Retain,Monthly churn rate,Subscribers who cancelled or didn't renew ÷ subscribers at start of month,Which subscribers cancel first?,4.5%,3.5%,End of month 6,Traffic source at sign-up; plan type,Subscription system,Subscriptions lead
+,,,,,,,,,,,
+,,,,,,,,,,,
+,,,,,,,,,,,
